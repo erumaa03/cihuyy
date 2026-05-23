@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #dff6ff, #bdefff);
+    color: #333;
+}
+
+/* NAVBAR */
+
+nav{
+    background-color: #4fc3f7;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav ul li:hover{
+    color: #003049;
+}
+
+/* HERO */
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 80px 60px;
+
+    flex-wrap: wrap;
+}
+
+.hero-text{
+    width: 50%;
+}
+
+.hero-text h1{
+    font-size: 50px;
+    color: #0288d1;
+
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    font-size: 18px;
+
+    margin-bottom: 25px;
+
+    line-height: 1.6;
+}
+
+.hero-text button{
+    padding: 12px 25px;
+
+    border: none;
+
+    background-color: #03a9f4;
+
+    color: white;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.hero-text button:hover{
+    background-color: #0288d1;
+}
+
+/* FOTO */
+
+.hero-image img{
+    width: 300px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ABOUT */
+
+.about{
+    text-align: center;
+
+    padding: 70px 50px;
+}
+
+.about h2{
+    color: #0288d1;
+
+    margin-bottom: 20px;
+
+    font-size: 35px;
+}
+
+/* PROJECT */
+
+.project{
+    padding: 70px 50px;
+}
+
+.project h2{
+    text-align: center;
+
+    color: #0288d1;
+
+    margin-bottom: 40px;
+
+    font-size: 35px;
+}
+
+.card-container{
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+.card{
+    background-color: white;
+
+    width: 260px;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card h3{
+    color: #03a9f4;
+
+    margin-bottom: 15px;
+}
+
+/* CONTACT */
+
+.contact{
+    background-color: #4fc3f7;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 60px;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #0288d1;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
